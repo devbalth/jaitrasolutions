@@ -1,0 +1,101 @@
+@media only screen and (max-width: 1024px) {
+
+    .heading {
+        text-align: center;
+    }
+
+    /* Training Program */
+
+    section#training-program .training-content {
+        justify-content: center;
+    }
+
+    /* Contact */
+
+    #contact .contact-details {
+        flex-direction: column;
+    }
+
+    #contact .contact-info-details {
+        width: 100%;
+    }
+
+    #contact .contact-info-img {
+        display: none;
+    }
+
+
+} 
+
+@media only screen and (max-width: 768px) {
+
+    .heading {
+        text-align: center;
+    }
+
+    /* Navigation */
+
+    nav .container .main-link {
+        display: none;
+    }
+
+    #navigation .mobile-menu {
+        display: flex;
+    }
+
+    .mobile-menu i,
+    .small-menu .close-menu
+    {
+        cursor: pointer;
+        font-size: 2rem;
+    }
+
+    /* Intro */
+
+    section#intro {
+        padding: 7rem 0;
+    }
+
+    /* Our Training Program */
+
+    section#our-services .service-content .service-box {
+        height: 300px;
+        padding: 2rem;
+    }
+
+    section#training-program .training-content .training-box {
+        height: 450px;
+        padding: 2rem;
+    }
+
+
+
+    /* Contact */
+
+    #contact .contact-details {
+        flex-direction: column;
+    }
+
+    #contact .contact-info-details {
+        width: 100%;
+    }
+
+    #contact .contact-info-img {
+        display: none;
+    }
+
+
+}
+
+
+
+@media only screen and (max-width: 468px) {
+
+    /* Our Training Program */
+
+    section#our-services .service-content .service-box {
+        height: 350px;
+        padding: 2rem;
+    }
+
+}
